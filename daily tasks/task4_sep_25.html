@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Remove Duplicates from Array</h2>
+<p>Unique numbers: <span id="demo"></span></p>
+
+<script>
+const numbers = [1, 2, 3, 2, 4, 3, 5, 1];
+
+
+const uniqueNumbers = [...new Set(numbers)];
+
+document.getElementById("demo").innerHTML = uniqueNumbers;
+</script>
+
+</body>
+</html>

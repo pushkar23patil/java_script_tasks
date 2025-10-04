@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Find First Number Greater Than a Value</h2>
+<p>The first number greater than 50 is: <span id="demo"></span></p>
+
+<script>
+const numbers = [10, 25, 30, 55, 60, 80];
+
+
+const result = numbers.find(num => num > 50);
+
+document.getElementById("demo").innerHTML = result;
+</script>
+
+</body>
+</html>

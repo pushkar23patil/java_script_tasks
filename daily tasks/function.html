@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <script>
+        // Regular function (Function Declaration) - it is hoisted
+        function add(a, b) {
+            return a + b;
+        }
+        console.log(add(20, 5)); // 25
+
+
+        //example no 1
+        function mul_element(p,q){
+         return p*q;
+        }
+         result=mul_element(7,3)
+         console.log(result); //answer is 21
+
+
+
+
+
+        // Hoisting example
+        console.log(subtract(10, 5)); // 5
+        function subtract(a, b) {
+            return a - b;
+        }
+
+        //example 1
+    sayHello();  
+        function sayHello() {
+            console.log("Hello, I am hoisted!");
+        }
+
+        //example 2
+         console.log(x); 
+        var x = 10;
+        console.log(x);
+
+
+        // Arrow function
+        const addArrow = (a, b) => a + b;
+        console.log(addArrow(5, 3)); // 8
+
+
+        //ex 1
+        const square = x => x * x;
+        console.log("Square:", square(4));
+
+        //ex 2
+        const g = () => "Hello, world!";
+        console.log("Greeting:", g());
+
+
+
+        // Named function expression
+        const multiply = function multiplyNumbers(a, b) {
+            return a * b;
+        };
+        console.log(multiply(3, 4)); // 12
+
+
+        //ex 1
+        const max = function maxNumbers(a, b) {
+         if (a>b) {
+           return "a is maximum number";
+            }
+         else
+            return"b is maximum number";
+        return(a,b);
+        };
+
+        console.log(max(1, 2));
+
+
+        // Named function expression
+        const a = function sayHello(name) {
+         return "Hello, " + name + "!";
+        
+        };
+        console.log(a("Pushkar")); // Hello, Pushkar!
+
+
+        // Anonymous function
+        const greet = function () {
+            return "Hello there!";
+        };
+        console.log(greet()); // "Hello there!"
+
+         
+        setTimeout(function() {
+        console.log("This runs after 2 seconds");
+        
+        }, 2000);
+
+
+          
+
+
+
+    </script>
+    </body>
+</html>

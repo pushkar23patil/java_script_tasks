@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>FizzBuzz from 1 to 50</h3>
+  <p id="demo"></p>
+
+  <script>
+    let a = "";
+    for (let i = 1; i <= 50; i++) {
+      if (i % 3 === 0 && i % 5 === 0) {
+        a = a + "FizzBuzz<br>";
+      } else if (i % 3 === 0) {
+        a = a + "Fizz<br>";
+      } else if (i % 5 === 0) {
+        a  = a +  "Buzz<br>";
+      } else {
+        a  = a +  i + "<br>";
+      }
+    }
+    document.getElementById("demo").innerHTML = a;
+  </script>
+</body>
+</html>

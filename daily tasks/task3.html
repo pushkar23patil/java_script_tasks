@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Person Object Properties</title>
+</head>
+<body>
+  <h2>Person Object Properties</h2>
+  <p id="demo"></p>
+
+  <script>
+    // Person object
+    let person = {
+      name: "Pushkar",
+      age: 22,
+      city: "kolhapur",
+      profession: "Student"
+    };
+
+    let a = "";
+    for (let key in person) {
+      a= a + key + ": " + person[key] + "<br>";
+    }
+
+    // Display result
+    document.getElementById("demo").innerHTML = a;
+  </script>
+</body>
+</html>
